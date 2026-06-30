@@ -14,7 +14,7 @@ impl AsyncBackend for OkHttpBackend {
     type AsyncClient = OkHttpClient;
 
     async fn create_async_client(&self, options: ClientOptions) -> Result<Self::AsyncClient> {
-        todo!()
+        OkHttpClient::new(options)
     }
 }
 

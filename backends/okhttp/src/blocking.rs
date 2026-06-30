@@ -12,7 +12,7 @@ impl BlockingBackend for OkHttpBackend {
     type BlockingClient = OkHttpClient;
 
     fn create_blocking_client(&self, options: ClientOptions) -> Result<Self::BlockingClient> {
-        todo!()
+        OkHttpClient::new(options)
     }
 }
 

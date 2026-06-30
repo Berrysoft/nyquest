@@ -10,6 +10,7 @@ mod r#async;
 #[cfg(feature = "blocking")]
 mod blocking;
 mod client;
+mod jvm;
 mod response;
 
 /// The backend implementation using OkHttp.
